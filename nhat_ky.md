@@ -7,7 +7,7 @@
 | 1 | A | `2069843` | Hỏi trước (Manual) | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | `git status --short` chỉ hiện `M src/filters.js`; `git diff` chỉ thêm thân hàm `filterByStatus`, giữ nguyên `todayLocal` và `overdue`; `npm test` đạt 7 pass (3 test phần A và 4 test cũ qua); thử thêm dữ liệu xấu `done: 'false'`, `done: 1` với `'  ACTIVE '` trả đúng `['1', '2']` và `status = null` trả về mảng mới đủ phần tử. |
 | 2 | B | `7d88fe8` | Hỏi trước (Manual) | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | `git status --short` chỉ hiện `M src/report.js`; `git diff` chỉ thêm thân hàm `countOverdueByAssignee`, không dùng thư viện ngoài; `npm test` đạt 9 pass (2 test phần B qua); thử thêm `assignee: ' An '`, `done: 'false'`, `due: '2026-12-07'` và hạn trùng ngày `2026-12-08` lúc 23:59 trả đúng `{ An: 1 }`. |
 | 3 | C | `890eba0` | Hỏi trước (Manual) | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | `git status --short` chỉ hiện `M src/tasks.js`; `git diff` chỉ thêm thân hàm `renameTask`, giữ nguyên mảng `tasks` và `markDone`; `npm test` đạt 12 pass (3 test phần C qua); thử thêm chuỗi 60 ký tự kèm khoảng trắng hai đầu ra độ dài 60, chuỗi 61 ký tự và `null` ném đúng thông báo lỗi, danh sách gốc giữ nguyên. |
-
+| - | D | `4f69b06` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Tự viết hàm `renderTabs` trong `src/tabs.js` theo đúng quy ước `done === true`; `npm test` đạt 14/14 pass; thử thêm `'  ACTIVE '` ra `Tất cả (6) · [Đang làm (5)] · Đã xong (1)` và dữ liệu xấu `done: 'false'`, `done: 1` với `current = null` đếm đúng `Đang làm (2)`. |
 ---
 
 ## Yêu cầu đã gửi
